@@ -8,7 +8,13 @@ The Amoleo · OS menu for the [Krikzz](https://krikzz.com) EverDrive GB X7.
 
 **For the main Amoleo · OS readme, including features, screenshots and installation, please go to [Amoleo-OS](https://github.com/ValadAmoleo/Amoleo-OS).**
 
-The code is still there too, in [`tools/x7-menu`](https://github.com/ValadAmoleo/Amoleo-OS/tree/main/tools/x7-menu), and will move here.
+## Building
+
+```sh
+git clone --recursive https://github.com/ValadAmoleo/Amoleo-OS-GB.git
+```
+
+Put your stock `GBCOS.BIN` in a folder outside the repository as `out/GBCOS.BIN`, and from that folder run `python path/to/Amoleo-OS-GB/tools/x7-menu/patch_screen.py`. See the [menu notes](tools/x7-menu/README.md). `hub/` is the main repository; in an existing clone, run `git submodule update --init`.
 
 ## Thanks
 

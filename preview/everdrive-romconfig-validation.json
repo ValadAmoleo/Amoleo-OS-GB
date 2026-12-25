@@ -1,6 +1,0 @@
-{
-  "status": "pass",
-  "checks": 1941,
-  "failed": 0,
-  "scope": "Real native romcfg reader, writer and CRC32; all 160 legal save/RTC/sensor combinations, corrupt data, missing files, read/write errors. Filesystem alone is stubbed."
-}

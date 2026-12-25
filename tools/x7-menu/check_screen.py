@@ -11,7 +11,7 @@ import time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-sys.path[:0] = [str(Path(__file__).parent), str(Path(__file__).parent.parent), str(Path(__file__).parent / 'snes')]
+sys.path[:0] = [str(Path(__file__).parent), str(Path(__file__).parents[2] / 'hub/tools'), str(Path(__file__).parent / 'snes')]
 from emulate import A, B, DISK_WRITE, DOWN, LEFT, MOUNT, RIGHT, SELECT, START, UP, Card, Console    # noqa: E402,F401
 import patch_screen
 from patch_screen import OS_ENTRIES, SHELF_GAMES, build, companion, filled, restoring, spin                              # noqa: E402

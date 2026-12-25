@@ -7,7 +7,7 @@ from functools import cache
 from pathlib import Path
 
 HERE = Path(__file__).parent
-sys.path += [str(HERE), str(HERE.parent), str(HERE.parent.parent)]
+sys.path += [str(HERE), str(HERE.parent), str(HERE.parents[2] / 'hub/tools')]
 import x7_snes                      # noqa: E402
 from asm import assemble            # noqa: E402
 from asm816 import assemble as assemble_snes    # noqa: E402
@@ -35,7 +35,7 @@ def program():
 
 def letters():
     """The GBA menus' letters, 6 by 12, for ASCII 32 to 127, and behind them the rest of the program."""
-    text = (HERE.parents[2] / 'common/slot_menu_font.inc').read_text()
+    text = (HERE.parents[2] / 'hub/shared/slot_menu_font.inc').read_text()
     glyphs = bytes(int(n, 16) for n in re.findall(r'0x[0-9a-f]{2}', text))[:95 * 12]
     assert not any(b & 0x80 for b in glyphs)
     return x7_snes.balanced(((b'AO'.ljust(128, b'\0') + glyphs).ljust(MORE_AT, b'\0') + program()[1]).ljust(x7_snes.SIZE, b'\0'))

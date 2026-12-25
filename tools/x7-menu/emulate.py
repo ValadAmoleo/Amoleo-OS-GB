@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-sys.path.insert(0, str(Path(__file__).parent.parent))
+sys.path.insert(0, str(Path(__file__).parents[2] / 'hub/tools'))
 from patch_screen import build              # noqa: E402
 
 DISK_INIT, MOUNT, DISK_READ, DISK_WRITE, READ_CLOCK, KEY_WAIT = 0x2657, 0x2efa, 0x28e1, 0x2ac7, 0x5acd, 0x1fb5

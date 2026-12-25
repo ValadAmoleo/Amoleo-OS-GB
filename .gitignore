@@ -1,16 +1,4 @@
 work/
-**/build/
+out/
 __pycache__/
 *.pyc
-preview/*.elf
-preview/*.map
-preview/*.log
-preview/*.gba
-release/
-dist/
-app/*.exe
-preview/*.png
-preview/*.gif
-preview/*.wav
-examples/
-tests/demo_assets.h

@@ -1,12 +1,12 @@
 """The help line's words, packed for screen.asm.
 
-Where a line does what the GBA menu's does, its words are read from common/slot_help.h, so
+Where a line does what the GBA menu's does, its words are read from hub/shared/slot_help.h, so
 the two can't drift apart. The rest are lines the GBA menu lacks, or that work differently."""
 import re
 from collections import Counter
 from pathlib import Path
 
-GBA = dict(re.findall(r'\{"([^"]+)","([^"]+)"\}', (Path(__file__).parents[2] / 'common/slot_help.h').read_text(encoding='utf-8')))
+GBA = dict(re.findall(r'\{"([^"]+)","([^"]+)"\}', (Path(__file__).parents[2] / 'hub/shared/slot_help.h').read_text(encoding='utf-8')))
 
 # Start's menu, by the numbers its rows have in menu.asm and at `everdrive` in screen.asm, from 1
 START = [

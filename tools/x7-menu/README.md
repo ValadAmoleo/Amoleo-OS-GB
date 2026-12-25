@@ -15,7 +15,7 @@ Run from a folder outside the repo that holds the stock file as `out/GBCOS.BIN`
 
 Cartridge art comes from the same converter as the GBA menu:
 
-    python tools/convert_labels.py --target x7 --input <Labels> --roms <card> --output <staging>
+    python hub/tools/convert_labels.py --target x7 --input <Labels> --roms <card> --output <staging>
 
 **The X7 art sits beside slot. advance's, but is not the same files.** slot. advance (GBA)
 reads `SYSTEM/SLOT/CARTS/<GBA|GB|GBC>/<game>.bmp`, bitmaps named after the game. The X7
@@ -257,12 +257,12 @@ cart (never in the simulator).
   Light, Amber, Blue, Pink, Original (the stock green) and Time of day. On the original: Standard,
   Light, Dark and Time of day; Standard puts back what the cartridge's loader left there, which the
   simulator can only guess at.
-- **Tags** are left out of titles by `plain`; the rules are `docs/TAGS.md`, the same as
+- **Tags** are left out of titles by `plain`; the rules are `hub/docs/TAGS.md`, the same as
   `x7_icons.plain_name`.
 
 - **Help line**: the bottom row of the Start and Select menus says what the picked line does, scrolling as
   in the GBA menus (a second, a pixel every two frames, a second). The words are in `help_text.py`. Lines
-  that do what the GBA's do take theirs from `common/slot_help.h` when the menu is built; the others are
+  that do what the GBA's do take theirs from `hub/shared/slot_help.h` when the menu is built; the others are
   this menu's own, as are all of Select's, which has no help on the GBA. They are packed (pairs of
   letters). Start's are at the end of the menu's half of `AMOLEOOS.BIN`, which has about 70 bytes left;
   Select's are in stock routines that nothing calls (`HELP_ROOM` in `patch_screen.py`), with about 300.
@@ -368,7 +368,7 @@ The menu's lettering (tiles `$80`-`$FF`) is saved and put back.
 
 The colour switch is **Select+Start**, on a shelf or in the viewer, or a line in our menu. With them off the viewer loads the plain pictures (`STEADY*.BIN`, `TURNFLAT.BIN`).
 
-The flat views are not scaled or packed on the cart: `tools/make_x7_box.py` makes a ready-made
+The flat views are not scaled or packed on the cart: `hub/tools/make_x7_box.py` makes a ready-made
 screen for each, one for Color (`SCREEN…`) and one for the original (`SHADES…`), up to 231 files
 and about 1.6 MB a game, in `SYSTEM/SLOT/BOXES/X7/<hash>/`, named by the same hash as the
 cartridge art. A Color view is 16 sectors, drawn into the second tile map while the screen
@@ -429,7 +429,7 @@ with a manual.
 | Whole page | **Left/Right** turn pages, **A** zooms in, **B** goes back to the shelf |
 | Zoomed | the d-pad moves over the page, **Select+Left/Right** turns the page, **A** or **B** shows the whole page |
 
-`tools/make_x7_manual.py` turns a folder of page pictures into the screens, in
+`hub/tools/make_x7_manual.py` turns a folder of page pictures into the screens, in
 `SYSTEM/SLOT/MANUALS/X7/<hash>/`: one file a page and kind (`PAGE001C.BIN` Color,
 `PAGE001S.BIN` line colours off, `PAGE001G.BIN` original Game Boy) and `MANPAGES.BIN`,
 the page count and each page's rows of zoomed screens. A screen is laid out as the box

@@ -1,6 +1,0 @@
-#ifndef LAUNCHER_VERSION_H
-#define LAUNCHER_VERSION_H
-
-#define LAUNCHER_VERSION_TEXT "v8.0"
-
-#endif

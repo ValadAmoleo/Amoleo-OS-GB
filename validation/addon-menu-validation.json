@@ -1,6 +1,0 @@
-{
-  "status": "pass",
-  "checks": 1034,
-  "failed": 0,
-  "scope": "Actual addon assembly in mGBA with emulated SRAM banks: menu glyphs, dirty rows, disabled states, resume, cheats, warm/cold markers and frame capture of both return fades. Select-hold runs through the real IRQ path with a display window and HBlank DMA active. Cartridge mapper/reset/SD timing and save states still require hardware."
-}
