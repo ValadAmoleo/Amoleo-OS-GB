@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:">
+<title>Amoleo OS patcher</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: light dark; --ground: #f7f5f1; --card: #fff; --ink: #1d1b19; --soft: #5f5a54; --line: #ded9d1; --accent: #8a4b14; --ok: #1d6b35; --bad: #a3261b; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #17161a; --card: #201f25; --ink: #eeeae4; --soft: #aca6b0; --line: #35333d; --accent: #f0ae6b; --ok: #7fd69a; --bad: #ff958a; } }
+  body { margin: 0; padding: 24px 16px; background: var(--ground); color: var(--ink); font: 16px/1.55 system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 1.7rem; }
+  h2 { margin: 0 0 8px; font-size: 1.15rem; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 18px 0; }
+  a { color: var(--accent); }
+  code { font-size: .9em; overflow-wrap: anywhere; }
+  li { margin: 4px 0; }
+  label { display: block; font-weight: 600; margin: 12px 0 6px; }
+  input { max-width: 100%; font: inherit; }
+  [role=status] { margin: 10px 0 0; }
+  [role=status]:empty { display: none; }
+  .ok { color: var(--ok); }
+  .bad, #problem { color: var(--bad); }
+  .download { display: inline-block; margin-top: 10px; padding: 9px 18px; border-radius: 8px; background: var(--accent); color: var(--card); font-weight: 600; text-decoration: none; }
+  [hidden] { display: none !important; }
+  .soft, footer { color: var(--soft); font-size: .92rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Amoleo OS patcher</h1>
+  <p>Adds Amoleo OS to your own copy of the EverDrive menu. It all happens in your browser: your file is not uploaded.</p>
+  <p><strong>Back up your SD card and saves first.</strong> Keep a copy of the stock menu: putting it back uninstalls Amoleo OS.</p>
+  <p id="problem" role="alert" hidden></p>
+  <noscript><p>The patcher needs JavaScript.</p></noscript>
+
+  <section data-cart="x7">
+    <h2>EverDrive GB X7</h2>
+    <p class="soft">Needs Krikzz's menu, OS v1.06.</p>
+    <ol>
+      <li>Copy <code>GBCSYS/GBCOS.BIN</code> from your card somewhere safe.</li>
+      <li>Choose that copy below, and download the ZIP.</li>
+      <li>Unzip it, and copy the <code>GBCSYS</code> and <code>SYSTEM</code> folders onto the card, adding to what is there and replacing <code>GBCOS.BIN</code>. They also add <code>AMOLEOOS.BIN</code>, which the menu needs, and <code>TURNCODE.BIN</code>, which turns box art smoothly on a Game Boy Color. Copy all three each time you update.</li>
+    </ol>
+    <label for="x7">Your stock <code>GBCOS.BIN</code></label>
+    <input id="x7" type="file" accept=".bin" disabled>
+    <p role="status"></p>
+    <a class="download" hidden>Download ZIP</a>
+  </section>
+
+  <section data-cart="x5">
+    <h2>EverDrive GBA Mini / X5</h2>
+    <p class="soft">Needs the one stock menu this was written for. Any other is refused. SHA-256 <code>c6a8494d7c13e9fef4f96a09958d27eec1a63ccdef836e6e09b9399af30b8b39</code></p>
+    <ol>
+      <li>Copy <code>GBASYS/GBAOS.GBA</code> from your card somewhere safe.</li>
+      <li>Choose that copy below, and download the ZIP.</li>
+      <li>Unzip it, and copy the <code>GBASYS</code> folder onto the card, adding to what is there and replacing <code>GBAOS.GBA</code>.</li>
+    </ol>
+    <label for="x5">Your stock <code>GBAOS.GBA</code></label>
+    <input id="x5" type="file" accept=".gba" disabled>
+    <p role="status"></p>
+    <a class="download" hidden>Download ZIP</a>
+    <p class="soft">Hold <strong>B</strong> at start-up to reach the stock menu.</p>
+  </section>
+
+  <footer>
+    <p>Cartridge art, box art and manuals are added separately with the tools in the project.</p>
+    <p>Amoleo OS is free software under the <a href="LICENSE">GPL</a> (<a href="NOTICE.md">notices</a>). <a id="source" href="https://github.com/ValadAmoleo/Amoleo-OS">Source</a> <span id="version"></span>. Not made or endorsed by Krikzz, and no stock menu is distributed here. Use at your own risk.</p>
+  </footer>
+</main>
+<script type="module" src="patch.js"></script>
+</body>
+</html>

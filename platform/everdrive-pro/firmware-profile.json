@@ -1,0 +1,13 @@
+{
+  "firmware": "v26.1026",
+  "firmware_sha256": "c44b70a569a3df904c23488c94670ea5b8fce1b264b009378d18ee50e5f7467f",
+  "menu_sha256": "cb7d312169fdd05c9c1a88db5ea94a7bb8b456bd9f53bc2c7062f2a1ee41faf7",
+  "menu_bytes": 76964,
+  "entry_offset": 192,
+  "entry_original": "060000ea",
+  "browser_offset": 650,
+  "browser_original": "05f0c1fe",
+  "hook_offset": 81920,
+  "sdk_commit": "cb1dc20e8a642469f2c089126e8c49ea50822e6e",
+  "edlink_commit": "44ed62d6af1c75a9b6a41e3cdef536dd0b205d55"
+}

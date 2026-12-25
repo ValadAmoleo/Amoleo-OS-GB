@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "frozen": true,
+  "converted": 3,
+  "generated_bmps": 9,
+  "repeated_runs": 2,
+  "macos_metadata_ignored": true,
+  "source_labels_rom_and_save_unchanged": true,
+  "scope": "Rebuilt converter executable with PR #4; GBA/GB/GBC folder input, AppleDouble resource forks, __MACOSX mirror and .DS_Store. Source unit suite also covers ZIP metadata."
+}

@@ -1,0 +1,44 @@
+omega/slot.elf :
+section                size        addr
+.crt0                   528   134217728
+.init                    12   134218256
+.plt                      0   134218268
+.text                112776   134218272
+.fini                    12   134331048
+.rodata             1610296   134331064
+.ctors                    0   135941360
+.dtors                    0   135941360
+.eh_frame                 4   135941360
+.gcc_except_table         0   135941364
+.iwram                12368    50331648
+.bss                   2340    50344016
+.data                  7516    50346356
+.init_array               4    50353872
+.fini_array               4    50353876
+.iwram0                   0    50353880
+.iwram1                   0    50353880
+.iwram2                   0    50353880
+.iwram3                   0    50353880
+.iwram4                   0    50353880
+.iwram5                   0    50353880
+.iwram6                   0    50353880
+.iwram7                   0    50353880
+.iwram8                   0    50353880
+.iwram9                   0    50353880
+.ewram                    0    33554432
+.sbss                249904    33554432
+.pad                      8    33804336
+.comment                 59           0
+.debug_aranges         4416           0
+.debug_info          267217           0
+.debug_abbrev         14844           0
+.debug_line          139760           0
+.debug_frame          13100           0
+.debug_str            43173           0
+.ARM.attributes          44           0
+.debug_loclists       99995           0
+.debug_rnglists        8460           0
+.debug_line_str         801           0
+Total               2587641
+
+

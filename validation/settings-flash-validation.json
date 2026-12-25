@@ -1,0 +1,136 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "target": "omega",
+      "chip": "0x2202",
+      "irq_initial": 0,
+      "guard_removed_control": false,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega",
+      "chip": "0x2202",
+      "irq_initial": 1,
+      "guard_removed_control": false,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega",
+      "chip": "0x227e",
+      "irq_initial": 0,
+      "guard_removed_control": false,
+      "nor_accesses": 384,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega",
+      "chip": "0x227e",
+      "irq_initial": 1,
+      "guard_removed_control": false,
+      "nor_accesses": 384,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega",
+      "chip": "0x2202",
+      "irq_initial": 0,
+      "guard_removed_control": true,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega",
+      "chip": "0x2202",
+      "irq_initial": 1,
+      "guard_removed_control": true,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 1552
+    },
+    {
+      "target": "omega",
+      "chip": "0x227e",
+      "irq_initial": 0,
+      "guard_removed_control": true,
+      "nor_accesses": 384,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega",
+      "chip": "0x227e",
+      "irq_initial": 1,
+      "guard_removed_control": true,
+      "nor_accesses": 384,
+      "unprotected_accesses": 384
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x2202",
+      "irq_initial": 0,
+      "guard_removed_control": false,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x2202",
+      "irq_initial": 1,
+      "guard_removed_control": false,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x227e",
+      "irq_initial": 0,
+      "guard_removed_control": false,
+      "nor_accesses": 384,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x227e",
+      "irq_initial": 1,
+      "guard_removed_control": false,
+      "nor_accesses": 384,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x2202",
+      "irq_initial": 0,
+      "guard_removed_control": true,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x2202",
+      "irq_initial": 1,
+      "guard_removed_control": true,
+      "nor_accesses": 1552,
+      "unprotected_accesses": 1552
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x227e",
+      "irq_initial": 0,
+      "guard_removed_control": true,
+      "nor_accesses": 384,
+      "unprotected_accesses": 0
+    },
+    {
+      "target": "omega-de",
+      "chip": "0x227e",
+      "irq_initial": 1,
+      "guard_removed_control": true,
+      "nor_accesses": 384,
+      "unprotected_accesses": 384
+    }
+  ],
+  "irq_state_restored": true,
+  "guard_removal_reproduces_failure": true,
+  "scope": "Actual Save_info and NOR-ID code; bus accesses instrumented to reject access with IRQs enabled. Word and buffered programming branches, both initial IME states, intact source buffer and final read-array reset. NOR timing and physical hardware are not emulated."
+}

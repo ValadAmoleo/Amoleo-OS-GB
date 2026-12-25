@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "checks": 71,
+  "failed": 0,
+  "scope": "Actual return_io_host.c / Slot_ReadReturn and Slot_ArmReturn; SRAM/cookie mocks, one-shot use, hard reset rejection, damaged records and banking guards. Compiled through libtcc because the standalone tcc.exe is blocked by Windows DLL relocation."
+}
